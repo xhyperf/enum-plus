@@ -1,0 +1,35 @@
+{
+    "name": "xhyperf/enum-plus",
+    "description": "",
+    "license": "MIT",
+    "keywords": [
+        "php",
+        "swoole",
+        "hyperf",
+        "enum"
+    ],
+    "homepage": "https://yangqi.co",
+    "support": {
+        "issues": "https://github.com/xhyperf/enum-plus/issues",
+        "source": "https://github.com/xhyperf/enum-plus",
+        "docs": "https://yangqi.co",
+        "pull-request": "https://github.com/xhyperf/enum-plus/pulls"
+    },
+    "require": {
+        "php": ">=8.1"
+    },
+    "suggest": {
+    },
+    "autoload": {
+        "psr-4": {
+            "XHyperf\\EnumPlus\\": "src/"
+        }
+    },
+    "autoload-dev": {
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "extra": {
+    }
+}
