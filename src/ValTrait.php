@@ -13,10 +13,10 @@ trait ValTrait
 {
     /**
      * 获取格式化后的键
-     * @param ...$args
+     * @param int|string ...$args
      * @return string
      */
-    public function val(...$args): string
+    public function val(int|string ...$args): string
     {
         if (! $args) {
             return $this->value;
