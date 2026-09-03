@@ -42,7 +42,7 @@ trait ValTrait
      */
     public function eq(int|string|BackedEnum|null $value): bool
     {
-        return $this->value == ($value instanceof BackedEnum ? $value->value : $value);
+        return $this->value === ($value instanceof BackedEnum ? $value->value : $value);
     }
 
     /**
@@ -52,6 +52,6 @@ trait ValTrait
      */
     public function neq(int|string|BackedEnum|null $value): bool
     {
-        return $this->value != ($value instanceof BackedEnum ? $value->value : $value);
+        return $this->value !== ($value instanceof BackedEnum ? $value->value : $value);
     }
 }
